@@ -3,6 +3,9 @@
 **Certified Opportunity Assessment for Electrical Systems** · Paper I, v1.0  
 Justin Candler · Nous Independent Research · 28 November 2026
 
+- **Paper I v1.0 on Zenodo** · [DOI 10.5281/zenodo.24622453](https://doi.org/10.5281/zenodo.24622453)
+- **Practitioner companion** · [How Much Can Better Grid Scheduling Save?](https://doi.org/10.5281/zenodo.24622560)
+
 | File | Contents |
 | --- | --- |
 | [Paper I](CRGC_Paper_I_v1.0.pdf) | Finalized manuscript |
