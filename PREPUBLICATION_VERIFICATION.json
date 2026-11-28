@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-28",
+  "status": "Substantive local release gates passed; upload/publication not yet asserted by this receipt",
+  "main_doi": "10.5281/zenodo.24622453",
+  "companion_doi": "10.5281/zenodo.24622560",
+  "version": "1.0",
+  "rc1_manifest_matches": 36,
+  "april_manifest_matches_at_intake": 19,
+  "april_evidence_matches": 13,
+  "originals_preserved": true,
+  "fresh_full_replay_identical_to_RC1": true,
+  "negative_controls": [
+    "changed input rejected",
+    "missing manifest member rejected",
+    "fractional binary rejected",
+    "leaf deletion loses coverage"
+  ],
+  "scoped_outcomes": {
+    "admit": 19,
+    "narrow": 6,
+    "sealed_inventory_separate": 48,
+    "California16": "missing",
+    "certified_live_feasible_savings": 0,
+    "hosts": 2,
+    "W09": "prospective"
+  },
+  "public_replay_scope": "Frozen April conventional UC only; not all W03-W08; no transmission/contingencies or native market case",
+  "broader_evidence": "Non-April outcomes are historical reports; complete raw executable materials unavailable in deposit; public indexes retain scope only",
+  "author_ORCID": "0009-0000-8579-5495",
+  "rights_confidentiality_confirmation": "Author confirmed 2026-11-28",
+  "funding_statement": "Independently financed by author through Nous Enterprises LLC; no external grants/institutional funding/commercial sponsorship; resources/subscriptions/expenses self-funded",
+  "competing_interests": "The author declares no competing interests.",
+  "build": {
+    "engine": "LuaHBTeX 1.24.0 TeX Live 2026",
+    "main_physical_pages": 37,
+    "main_substantive_numbered_body_pages": 30,
+    "companion_physical_pages": 12,
+    "passes": 3,
+    "overfull_boxes": 0,
+    "unresolved_references": 0,
+    "missing_character_warnings": 0,
+    "other_warning": "epstopdf shell escape disabled; no EPS assets used",
+    "visual_review": "All main pages contact-sheet reviewed, final title/declaration pages rechecked; all companion pages contact-sheet reviewed",
+    "main_pdf_sha256": "931f9c3d5682d83d94d401329ce10387f47b4d6915b28f1274893f3ecb4e6704",
+    "main_source_sha256": "40ff9fe565f3dd018742a309dbbc035ee03a58339ec090f383c9d8d65285a955",
+    "companion_pdf_sha256": "2a1e5d8ff28f36704c3d1598c93780b19e7813f183ff18b819ab2c7cce55886a",
+    "original_logo_sha256": "bdfff8716596a351b480896d4bc21a7786470d6283c050b4ee801e3a88d061b6"
+  },
+  "no_new_W09_or_optimizer_search": true,
+  "external_inference_fees": 0,
+  "private_repository_changes": false,
+  "private_review_bundle_uploaded": false
+}
