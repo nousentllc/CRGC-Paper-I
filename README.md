@@ -1,5 +1,12 @@
 # Computationally Recoverable Grid Capability, Paper I: Certified Opportunity Assessment for Electrical Systems
 
+## Manuscripts and preservation · December 13, 2026
+
+[Manuscript and PDF catalog](docs/ARTIFACT_CATALOG.md) · [File identities and compilation gaps](docs/artifact-manifest-2026-12-13.json).
+
+The catalog identifies the files actually present and distinguishes manuscript artifacts from code, data, or a web resource.
+
+
 **Version 1.0** · Justin Candler · Nous Independent Research · 28 November 2026
 
 **[Zenodo DOI 10.5281/zenodo.24622453](https://doi.org/10.5281/zenodo.24622453)** is the main link for Paper I and its practitioner companion, *How Much Can Better Grid Scheduling Save?* Both PDFs and their editable sources are available in that record.

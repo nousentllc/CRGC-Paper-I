@@ -1,0 +1,23 @@
+{
+  "schema": "nous.energy.artifact-catalog.v1",
+  "as_of": "2026-12-13 America/Detroit",
+  "repository": "nousentllc/CRGC-Paper-I",
+  "default_branch_commit_before_reconciliation": "55a3c7c266475a00c913ee445c1559e64d2d2407",
+  "scope": "PDF, TeX, DOC/DOCX and bibliography inventory; explicitly named branch variants. Not a whole-repository mirror or proof replay.",
+  "main_artifacts": [
+    {
+      "path": "CRGC_Paper_I_v1.0.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16663e48a1638a8992a2c798c946026e47dace2e",
+      "size": 528580,
+      "url": "https://api.github.com/repos/nousentllc/CRGC-Paper-I/git/blobs/16663e48a1638a8992a2c798c946026e47dace2e",
+      "ref": "55a3c7c266475a00c913ee445c1559e64d2d2407",
+      "branch": "main"
+    }
+  ],
+  "additional_unique_branch_artifacts": [],
+  "new_preserved_artifacts": [],
+  "compilation_gaps": [],
+  "historical_rule": "Preservation is not endorsement or supersession. Private drafts retain their original privacy."
+}
